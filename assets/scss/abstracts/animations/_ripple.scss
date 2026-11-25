@@ -1,0 +1,11 @@
+@keyframes ripple {
+    0% {
+        transform: scale(0);
+        background-color: rgba(223, 23, 95, 0.7);
+    }
+
+    100% {
+        transform: scale(2.1);
+        background-color: rgba(223, 23, 95, 0);
+    }
+}

@@ -1,0 +1,52 @@
+@use '../../abstracts' as v;
+@use '../../abstracts/animations';
+
+.order-pickup {
+    position: fixed;
+    right: 3%;
+    bottom: 3%;
+    z-index: 12;
+
+    &__link {
+        display: block;
+    }
+
+    &__icon {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        width: 3.5em;
+        height: 3.5em;
+        padding: .5em;
+        border: 1px solid v.$color-border;
+        color: v.$color-white;
+        background-color: v.$color-secondary;
+
+        &::after,
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            z-index: -1;
+            animation: ripple 1.7s linear infinite forwards;
+            background-color: rgba(v.$color-white, 0.5);
+        }
+
+        &::after {
+            animation-delay: .7s;
+        }
+
+        &::before {
+            animation-delay: .9s;
+        }
+
+        svg {
+            font-size: 1.1em;
+        }
+    }
+}

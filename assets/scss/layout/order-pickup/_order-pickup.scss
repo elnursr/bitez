@@ -31,24 +31,26 @@
         letter-spacing: .1em;
         font-size: .7em;
         font-weight: 455;
+        padding: .8em;
         order: 0;
         opacity: 0;
-        padding: .5em;
-        border-radius: .5em;
+        border-radius: 1em;
         transform: scale(.9);
         transition: .3s opacity, transform .3s;
         color: v.$color-white;
-        background-color: v.$color-secondary;
+        background-size: cover;
+        background-position: center;
+        background-image: url('../../media/svg/nav_link_line.svg');
 
         &::before {
             content: '';
             position: absolute;
             left: 50%;
-            bottom: -51%;
-            width: 9%;
+            bottom: -29%;
+            width: 12%;
             height: 85%;
-            z-index: -3;
-            transform: translateX(-50%) rotate(32deg);
+            z-index: -1;
+            transform: translateX(-50%) rotate(9deg);
             background-color: v.$color-secondary;
             clip-path: polygon(100% 0, 50% 100%, 0 0);
         }

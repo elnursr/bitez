@@ -16,15 +16,15 @@
 
         &:hover {
             .order-pickup__label {
-                visibility: visible;
-                opacity: 1;
-                transform: scale(1);
+                // visibility: visible;
+                // opacity: 1;
+                // transform: scale(1);
             }
         }
     }
 
     &__label {
-        visibility: hidden;
+        // visibility: hidden;
         position: relative;
         text-transform: capitalize;
         text-align: center;
@@ -33,10 +33,10 @@
         font-weight: 455;
         padding: .8em;
         order: 0;
-        opacity: 0;
+        // opacity: 0;
         border-radius: 1em;
         transform: scale(.9);
-        transition: .3s opacity, transform .3s;
+        // transition: .3s opacity, transform .3s;
         color: v.$color-white;
         background-size: cover;
         background-position: center;
@@ -69,11 +69,11 @@
         justify-content: center;
         align-items: center;
         border-radius: 50%;
-        width: 3.5em;
-        height: 3.5em;
+        width: 2.7em;
+        height: 2.7em;
         padding: .5em;
         order: 1;
-        border: 1px solid v.$color-white;
+        box-shadow: 0 0 7px 3px rgba(v.$color-secondary,.7);
         color: v.$color-white;
         background-color: v.$color-secondary;
 

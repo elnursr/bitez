@@ -1,3 +1,4 @@
+@use '../../utilities' as u;
 @use '../../abstracts' as v;
 @use '../../abstracts/animations';
 
@@ -8,7 +9,56 @@
     z-index: 12;
 
     &__link {
-        display: block;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.1em 0;
+
+        &:hover {
+            .order-pickup__label {
+                visibility: visible;
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    }
+
+    &__label {
+        visibility: hidden;
+        position: relative;
+        text-transform: capitalize;
+        text-align: center;
+        letter-spacing: .1em;
+        font-size: .7em;
+        font-weight: 455;
+        order: 0;
+        opacity: 0;
+        padding: .5em;
+        border-radius: .5em;
+        transform: scale(.9);
+        transition: .3s opacity, transform .3s;
+        color: v.$color-white;
+        background-color: rgba(v.$color-secondary, .85);
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -51%;
+            width: 9%;
+            height: 85%;
+            z-index: -1;
+            transform: translateX(-50%) rotate(32deg);
+            background-color: v.$color-secondary;
+            clip-path: polygon(100% 0, 50% 100%, 0 0);
+        }
+
+        // mobile s, m, l
+        @include u.breakpoint-between(v.$mobile, 's', v.$tablet, 'm') {
+            visibility: visible;
+            opacity: 1;
+            transform: scale(1);
+        }
     }
 
     &__icon {
@@ -20,7 +70,8 @@
         width: 3.5em;
         height: 3.5em;
         padding: .5em;
-        border: 1px solid v.$color-border;
+        order: 1;
+        border: 1px solid v.$color-white;
         color: v.$color-white;
         background-color: v.$color-secondary;
 

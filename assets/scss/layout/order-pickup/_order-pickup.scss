@@ -12,7 +12,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 1.1em 0;
+        gap: 1em 0;
 
         &:hover {
             .order-pickup__label {
@@ -34,7 +34,7 @@
         padding: .8em;
         order: 0;
         // opacity: 0;
-        border-radius: 1em;
+        border-radius: 1.5em;
         transform: scale(.9);
         // transition: .3s opacity, transform .3s;
         color: v.$color-white;
@@ -46,8 +46,8 @@
             content: '';
             position: absolute;
             left: 50%;
-            bottom: -29%;
-            width: 12%;
+            bottom: -27%;
+            width: 15%;
             height: 85%;
             z-index: -1;
             transform: translateX(-50%) rotate(9deg);
@@ -99,7 +99,7 @@
         }
 
         svg {
-            font-size: 1.1em;
+            font-size: .85em;
         }
     }
 }

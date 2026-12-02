@@ -50,9 +50,9 @@
             width: 15%;
             height: 85%;
             z-index: -1;
+            clip-path: polygon(100% 0, 50% 100%, 0 0);
             transform: translateX(-50%) rotate(9deg);
             background-color: v.$color-secondary;
-            clip-path: polygon(100% 0, 50% 100%, 0 0);
         }
 
         // mobile s, m, l
@@ -73,9 +73,9 @@
         height: 2.7em;
         padding: .5em;
         order: 1;
-        box-shadow: 0 0 7px 3px rgba(v.$color-secondary,.7);
         color: v.$color-white;
         background-color: v.$color-secondary;
+        box-shadow: 0 0 7px 3px rgba(v.$color-secondary,.7);
 
         &::after,
         &::before {
